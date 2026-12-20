@@ -1,0 +1,20 @@
+States,Outcome,Change (%),95% interval (%),"p, state clusters"
+California and Minnesota,DAFW cases,+4.6,−1.7 to +11.4,0.158
+California and Minnesota,DJTR and other recordable cases,+7.5,+3.4 to +11.7,<0.001
+California and Minnesota,DJTR cases,+8.9,+2.8 to +15.3,0.004
+California and Minnesota,Other recordable cases,−3.6,−7.7 to +0.7,0.097
+California and Minnesota,Days away per DAFW case,−7.2,−9.7 to −4.5,<0.001
+California and Minnesota,Days restricted per DJTR case,+1.6,−1.9 to +5.2,0.380
+California and Minnesota,DJTR and other recordable cases against DAFW cases,+2.7,−5.9 to +12.1,0.552
+California and Minnesota,DJTR cases against DAFW cases,+4.1,−6.2 to +15.4,0.453
+California and Minnesota,Other recordable cases against DAFW cases,−7.9,−13.7 to −1.6,0.015
+"New York, Oregon and Washington",DAFW cases,+8.5,+1.1 to +16.4,0.023
+"New York, Oregon and Washington",DJTR and other recordable cases,+9.6,+1.6 to +18.3,0.018
+"New York, Oregon and Washington",DJTR cases,+16.1,+3.5 to +30.2,0.011
+"New York, Oregon and Washington",Other recordable cases,+2.1,−8.2 to +13.6,0.702
+"New York, Oregon and Washington",Days away per DAFW case,−5.1,−7.6 to −2.5,<0.001
+"New York, Oregon and Washington",DJTR and other recordable cases against DAFW cases,+1.0,−4.2 to +6.5,0.700
+"New York, Oregon and Washington",DJTR cases against DAFW cases,+7.0,−0.9 to +15.5,0.086
+"New York, Oregon and Washington",Other recordable cases against DAFW cases,−5.9,−12.3 to +1.0,0.091
+"California and Minnesota, site-years over the day cap dropped",Days away per DAFW case,−6.9,−9.5 to −4.2,<0.001
+"California and Minnesota, site-years over the day cap dropped",Days restricted per DJTR case,+1.5,−2.0 to +5.1,0.406

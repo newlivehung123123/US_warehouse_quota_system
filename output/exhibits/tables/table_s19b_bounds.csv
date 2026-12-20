@@ -1,0 +1,11 @@
+Covariance,Largest post-law violation relative to pre-law (M),Average post-law change (%),Identified set (%),Robust 95% interval (%)
+Randomisation,0.00,+2.9,+2.9 to +2.9,−10.3 to +18.0
+Randomisation,0.50,+2.9,−9.5 to +16.9,−44.2 to +89.1
+Randomisation,1.00,+2.9,−20.3 to +32.8,−68.6 to +235.7
+Randomisation,1.50,+2.9,−29.9 to +50.8,−82.6 to +502.4
+Randomisation,2.00,+2.9,−38.3 to +71.4,−90.3 to +985.3
+Cluster,0.00,+2.9,+2.9 to +2.9,+0.2 to +5.6
+Cluster,0.50,+2.9,−9.5 to +16.9,−20.8 to +36.3
+Cluster,1.00,+2.9,−20.3 to +32.8,−39.5 to +78.2
+Cluster,1.50,+2.9,−29.9 to +50.8,−53.7 to +133.3
+Cluster,2.00,+2.9,−38.3 to +71.4,−64.7 to +205.2

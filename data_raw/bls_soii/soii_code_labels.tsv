@@ -1,0 +1,74 @@
+code_type	code	label
+industry	000000	All workers
+industry	423000	Merchant wholesalers, durable goods
+industry	423100	Motor vehicle and motor vehicle parts and supplies merchant wholesalers
+industry	423110	Automobile and other motor vehicle merchant wholesalers
+industry	423120	Motor vehicle supplies and new parts merchant wholesalers
+industry	423130	Tire and tube merchant wholesalers
+industry	423140	Motor vehicle parts (used) merchant wholesalers
+industry	423200	Furniture and home furnishing merchant wholesalers
+industry	423210	Furniture merchant wholesalers
+industry	423220	Home furnishing merchant wholesalers
+industry	423300	Lumber and other construction materials merchant wholesalers
+industry	423320	Brick, stone, and related construction material merchant wholesalers
+industry	423400	Professional and commercial equipment and supplies merchant wholesalers
+industry	423500	Metal and mineral (except petroleum) merchant wholesalers
+industry	423600	Household appliances and electrical and electronic goods merchant wholesalers
+industry	423700	Hardware, and plumbing and heating equipment and supplies merchant wholesalers
+industry	423800	Machinery, equipment, and supplies merchant wholesalers
+industry	423900	Miscellaneous durable goods merchant wholesalers
+industry	423910	Sporting and recreational goods and supplies merchant wholesalers
+industry	423920	Toy and hobby goods and supplies merchant wholesalers
+industry	423930	Recyclable material merchant wholesalers
+industry	423940	Jewelry, watch, precious stone, and precious metal merchant wholesalers
+industry	423990	Other miscellaneous durable goods merchant wholesalers
+industry	424000	Merchant wholesalers, nondurable goods
+industry	424100	Paper and paper product merchant wholesalers
+industry	424200	Drugs and druggists' sundries merchant wholesalers
+industry	424300	Apparel, piece goods, and notions merchant wholesalers
+industry	424400	Grocery and related product merchant wholesalers
+industry	424500	Farm product raw material merchant wholesalers
+industry	424600	Chemical and allied products merchant wholesalers
+industry	424700	Petroleum and petroleum products merchant wholesalers
+industry	424800	Beer, wine, and distilled alcoholic beverage merchant wholesalers
+industry	424900	Miscellaneous nondurable goods merchant wholesalers
+industry	454100	Electronic shopping and mail-order houses (discontinued in 2025)
+industry	454110	Electronic shopping and mail-order houses (discontinued in 2025)
+industry	454111	Electronic shopping (discontinued in 2019)
+industry	454112	Electronic auctions (discontinued in 2019)
+industry	454113	Mail-order houses (discontinued in 2019)
+industry	455000	General merchandise retailers (added in 2025)
+industry	455100	Department stores (added in 2025)
+industry	455200	Warehouse clubs, supercenters, and other general merchandise retailers (added in 2025)
+industry	455210	Warehouse clubs, supercenters, and other general merchandise retailers (added in 2025)
+industry	455211	Warehouse clubs and supercenters (added in 2025)
+industry	455219	All other general merchandise retailers (added in 2025)
+industry	492000	Couriers and messengers
+industry	492100	Couriers and express delivery services
+industry	492200	Local messengers and local delivery
+industry	493000	Warehousing and storage
+industry	493100	Warehousing and storage
+industry	493110	General warehousing and storage
+industry	493120	Refrigerated warehousing and storage
+industry	493130	Farm product warehousing and storage
+industry	493190	Other warehousing and storage
+data_type	3	Rate of injury and illness cases per 100 full-time workers (Size class 0, all sizes)
+data_type	K	Rate of injury and illness cases per 100 full-time workers (Size class 3)
+data_type	Q	Rate of injury and illness cases per 100 full-time workers (Size class 4)
+data_type	W	Rate of injury and illness cases per 100 full-time workers (Size class 5)
+case_type	1	Total recordable cases
+case_type	2	Cases involving days away from work, job restriction, or transfer
+case_type	3	Cases involving days away from work
+case_type	4	Cases involving days of job transfer or restriction
+case_type	8	Other recordable cases
+area	000	All ownerships, All U.S.
+area	100	Private industry, All U.S.
+area	106	Private industry, California
+area	127	Private industry, Minnesota
+area	136	Private industry, New York
+area	141	Private industry, Oregon
+area	153	Private industry, Washington
+footnote	A	Industry added in 2019
+footnote	C	Less than 15 cases
+footnote	L	Less than 50 cases
+footnote	Z	Rate rounded to zero

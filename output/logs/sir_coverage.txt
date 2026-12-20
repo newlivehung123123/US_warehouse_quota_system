@@ -1,0 +1,94 @@
+reports 2016 to 2025 in NAICS 423, 424, 4541, 492 and 493: 8558
+reports by state group and FederalState flag:
+FederalState   0     1
+state_group           
+CA             6     0
+MN             4     0
+NY             0   381
+OR             1     0
+WA             2     0
+comparison    24  7339
+later-acting   0   801
+ state_group  file_year  sites_100plus  sites_with_report  reports  reports_matched  reports_matched_100plus  share_sites_with_report  share_reports_matched
+          CA       2016            261                  0      NaN              NaN                      NaN                    0.000                    NaN
+          CA       2017            682                  0      1.0              0.0                      0.0                    0.000                  0.000
+          CA       2018            751                  0      NaN              NaN                      NaN                    0.000                    NaN
+          CA       2019            764                  0      1.0              0.0                      0.0                    0.000                  0.000
+          CA       2020            766                  0      2.0              0.0                      0.0                    0.000                  0.000
+          CA       2021            849                  0      NaN              NaN                      NaN                    0.000                    NaN
+          CA       2022            968                  0      2.0              0.0                      0.0                    0.000                  0.000
+          CA       2023           1056                  0      NaN              NaN                      NaN                    0.000                    NaN
+          CA       2024           1112                  0      NaN              NaN                      NaN                    0.000                    NaN
+          CA       2025           1067                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2016             38                  0      1.0              0.0                      0.0                    0.000                  0.000
+          MN       2017             93                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2018            114                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2019            119                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2020            117                  0      1.0              0.0                      0.0                    0.000                  0.000
+          MN       2021            127                  0      1.0              0.0                      0.0                    0.000                  0.000
+          MN       2022            145                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2023            158                  0      1.0              1.0                      0.0                    0.000                  1.000
+          MN       2024            164                  0      NaN              NaN                      NaN                    0.000                    NaN
+          MN       2025            153                  0      NaN              NaN                      NaN                    0.000                    NaN
+          NY       2016            209                  3     24.0              4.0                      3.0                    0.014                  0.167
+          NY       2017            207                 12     48.0             17.0                     13.0                    0.058                  0.354
+          NY       2018            233                  8     42.0             16.0                      8.0                    0.034                  0.381
+          NY       2019            257                  9     43.0             16.0                     11.0                    0.035                  0.372
+          NY       2020            259                  8     48.0             22.0                      9.0                    0.031                  0.458
+          NY       2021            285                  5     40.0             13.0                      6.0                    0.018                  0.325
+          NY       2022            329                 10     42.0             15.0                     11.0                    0.030                  0.357
+          NY       2023            375                  8     35.0             15.0                      9.0                    0.021                  0.429
+          NY       2024            385                  5     31.0              7.0                      5.0                    0.013                  0.226
+          NY       2025            383                  7     28.0              9.0                      7.0                    0.018                  0.321
+          OR       2016             83                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2017             81                  0      1.0              0.0                      0.0                    0.000                  0.000
+          OR       2018             92                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2019             94                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2020             93                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2021             98                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2022            120                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2023            126                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2024            124                  0      NaN              NaN                      NaN                    0.000                    NaN
+          OR       2025            111                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2016             47                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2017             96                  0      1.0              0.0                      0.0                    0.000                  0.000
+          WA       2018            116                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2019            145                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2020            155                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2021            172                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2022            191                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2023            209                  0      1.0              0.0                      0.0                    0.000                  0.000
+          WA       2024            220                  0      NaN              NaN                      NaN                    0.000                    NaN
+          WA       2025            227                  0      NaN              NaN                      NaN                    0.000                    NaN
+  comparison       2016           4280                118    681.0            213.0                    129.0                    0.028                  0.313
+  comparison       2017           4451                124    714.0            242.0                    135.0                    0.028                  0.339
+  comparison       2018           5012                147    781.0            262.0                    160.0                    0.029                  0.335
+  comparison       2019           5270                158    808.0            278.0                    174.0                    0.030                  0.344
+  comparison       2020           5226                139    672.0            238.0                    156.0                    0.027                  0.354
+  comparison       2021           5925                161    696.0            289.0                    179.0                    0.027                  0.415
+  comparison       2022           6730                194    809.0            332.0                    213.0                    0.029                  0.410
+  comparison       2023           7501                180    713.0            331.0                    197.0                    0.024                  0.464
+  comparison       2024           7648                168    754.0            308.0                    179.0                    0.022                  0.408
+  comparison       2025           7562                150    735.0            285.0                    161.0                    0.020                  0.388
+later-acting       2016            424                  8     86.0             24.0                     10.0                    0.019                  0.279
+later-acting       2017            442                 20     73.0             33.0                     22.0                    0.045                  0.452
+later-acting       2018            475                 14     90.0             27.0                     17.0                    0.029                  0.300
+later-acting       2019            491                 17     92.0             34.0                     18.0                    0.035                  0.370
+later-acting       2020            489                 15     61.0             21.0                     17.0                    0.031                  0.344
+later-acting       2021            522                 18     77.0             35.0                     20.0                    0.034                  0.455
+later-acting       2022            568                 24     93.0             42.0                     31.0                    0.042                  0.452
+later-acting       2023            655                 19     78.0             34.0                     20.0                    0.029                  0.436
+later-acting       2024            648                 22     80.0             38.0                     23.0                    0.034                  0.475
+later-acting       2025            663                 23     71.0             33.0                     24.0                    0.035                  0.465
+NY site-years 2018 to 2025 with 100+ employees: 2506, with any matched report: 60
+NY reports matched to Amazon names: 1
+match scores of accepted pairs, quantiles of name and address scores:
+       name_score  addr_score
+count      3234.0      3234.0
+mean         83.5        94.8
+std          28.2        15.7
+min           0.0         0.0
+25%          72.7       100.0
+50%         100.0       100.0
+75%         100.0       100.0
+max         100.0       100.0

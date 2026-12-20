@@ -1,0 +1,35 @@
+Panel,Estimate,Model,Change (%),95% interval (%),"p, state clusters","p, randomisation",Sites,Treated sites,States
+A. All five laws,"H1, covered sites","Poisson, DART cases, site fixed effects only",+8.4,+4.2 to +12.8,<0.001,n.a.,"20,829",988,48
+A. All five laws,"H1, covered sites","Poisson, DART cases, with a linear trend for every site",+3.5,−1.1 to +8.2,0.135,0.582,"20,829",988,48
+A. All five laws,"H1, covered sites","Least squares, DART rate, site fixed effects only",+2.1,+0.1 to +4.1,0.041,n.a.,"21,871","1,032",48
+A. All five laws,"H1, covered sites","Least squares, DART rate, with a linear trend for every site",+1.6,−3.9 to +7.1,0.573,n.a.,"21,871","1,032",48
+A. All five laws,"H2a, Amazon sites against other covered sites","Poisson, DART cases, site fixed effects only",−11.9,−14.8 to −8.9,<0.001,n.a.,"20,829",988,48
+A. All five laws,"H2a, Amazon sites against other covered sites","Poisson, DART cases, with a linear trend for every site",+10.5,+4.4 to +17.0,<0.001,0.550,"20,829",988,48
+A. All five laws,"H2a, Amazon sites against other covered sites","Least squares, DART rate, site fixed effects only",−33.4,−47.6 to −19.1,<0.001,n.a.,"21,871","1,032",48
+A. All five laws,"H2a, Amazon sites against other covered sites","Least squares, DART rate, with a linear trend for every site",+1.1,−34.0 to +36.3,0.950,n.a.,"21,871","1,032",48
+A. All five laws,"H2b, warehousing and electronic shopping against wholesale","Poisson, DART cases, site fixed effects only",−4.2,−6.8 to −1.6,0.002,n.a.,"20,829",988,48
+A. All five laws,"H2b, warehousing and electronic shopping against wholesale","Poisson, DART cases, with a linear trend for every site",+7.5,+0.4 to +15.1,0.037,0.499,"20,829",988,48
+A. All five laws,"H2b, warehousing and electronic shopping against wholesale","Least squares, DART rate, site fixed effects only",−5.3,−9.9 to −0.7,0.023,n.a.,"21,871","1,032",48
+A. All five laws,"H2b, warehousing and electronic shopping against wholesale","Least squares, DART rate, with a linear trend for every site",−3.3,−7.5 to +0.8,0.113,n.a.,"21,871","1,032",48
+A. All five laws,"Couriers against wholesale, New York and Minnesota","Poisson, DART cases, site fixed effects only",+26.8,+21.8 to +32.2,<0.001,n.a.,"20,829",988,48
+A. All five laws,"Couriers against wholesale, New York and Minnesota","Poisson, DART cases, with a linear trend for every site",+25.9,+11.1 to +42.8,<0.001,n.a.,"20,829",988,48
+A. All five laws,"Couriers against wholesale, New York and Minnesota","Least squares, DART rate, site fixed effects only",+9.5,+4.5 to +14.6,<0.001,n.a.,"21,871","1,032",48
+A. All five laws,"Couriers against wholesale, New York and Minnesota","Least squares, DART rate, with a linear trend for every site",+8.0,−0.7 to +16.7,0.071,n.a.,"21,871","1,032",48
+A. All five laws,"H4a, small uncovered sites","Poisson, DART cases, site fixed effects only",+8.3,+4.7 to +12.0,<0.001,n.a.,"53,603","2,386",48
+A. All five laws,"H4a, small uncovered sites","Poisson, DART cases, with a linear trend for every site",+9.3,+4.7 to +14.1,<0.001,0.258,"53,603","2,386",48
+A. All five laws,"H4a, small uncovered sites","Least squares, DART rate, site fixed effects only",+8.2,+1.9 to +14.6,0.011,n.a.,"88,043","3,622",48
+A. All five laws,"H4a, small uncovered sites","Least squares, DART rate, with a linear trend for every site",+8.1,−6.0 to +22.3,0.260,n.a.,"88,043","3,622",48
+A. All five laws,"H4b, uncovered couriers","Poisson, DART cases, site fixed effects only",−14.7,−18.4 to −10.8,<0.001,n.a.,"8,633",475,46
+A. All five laws,"H4b, uncovered couriers","Poisson, DART cases, with a linear trend for every site",−20.1,−23.8 to −16.1,<0.001,0.026,"8,633",475,46
+A. All five laws,"H4b, uncovered couriers","Least squares, DART rate, site fixed effects only",−10.6,−13.1 to −8.0,<0.001,n.a.,"9,083",484,46
+A. All five laws,"H4b, uncovered couriers","Least squares, DART rate, with a linear trend for every site",−12.3,−24.9 to +0.3,0.055,n.a.,"9,083",484,46
+B. H1 for every law alone,"H1, covered sites, California","Poisson, DART cases, site fixed effects only",+6.7,+3.7 to +9.8,n.a.,n.a.,"4,153",516,43
+B. H1 for every law alone,"H1, covered sites, California","Poisson, DART cases, with a linear trend for every site",+5.5,+2.5 to +8.7,n.a.,n.a.,"4,153",516,43
+B. H1 for every law alone,"H1, covered sites, New York","Poisson, DART cases, site fixed effects only",+15.3,+11.3 to +19.4,n.a.,n.a.,"5,820",255,44
+B. H1 for every law alone,"H1, covered sites, New York","Poisson, DART cases, with a linear trend for every site",+0.7,−4.9 to +6.6,n.a.,n.a.,"5,820",255,44
+B. H1 for every law alone,"H1, covered sites, Minnesota","Poisson, DART cases, site fixed effects only",+14.5,+9.7 to +19.4,n.a.,n.a.,"2,251",40,44
+B. H1 for every law alone,"H1, covered sites, Minnesota","Poisson, DART cases, with a linear trend for every site",−11.8,−17.2 to −5.9,n.a.,n.a.,"2,251",40,44
+B. H1 for every law alone,"H1, covered sites, Washington","Poisson, DART cases, site fixed effects only",+0.9,−1.9 to +3.6,n.a.,n.a.,"4,890",130,44
+B. H1 for every law alone,"H1, covered sites, Washington","Poisson, DART cases, with a linear trend for every site",−9.9,−13.2 to −6.5,n.a.,n.a.,"4,890",130,44
+B. H1 for every law alone,"H1, covered sites, Oregon","Poisson, DART cases, site fixed effects only",+8.9,+5.1 to +12.9,n.a.,n.a.,"3,715",47,43
+B. H1 for every law alone,"H1, covered sites, Oregon","Poisson, DART cases, with a linear trend for every site",+24.5,+21.0 to +28.2,n.a.,n.a.,"3,715",47,43

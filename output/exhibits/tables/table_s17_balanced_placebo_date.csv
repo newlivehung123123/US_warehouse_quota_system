@@ -1,0 +1,19 @@
+Sample or model,Estimate,Change (%),95% interval (%),"p, state clusters",Sites,States
+Baseline,"H1, covered sites",+8.5,+4.3 to +12.9,<0.001,"23,033",48
+Baseline,"H2a, Amazon sites against other covered sites",−11.9,−14.9 to −8.9,<0.001,"23,033",48
+Baseline,"H2b, warehousing and electronic shopping against wholesale",−4.3,−6.8 to −1.7,0.001,"23,033",48
+Baseline,"Couriers against wholesale, New York and Minnesota",+26.8,+21.7 to +32.1,<0.001,"23,033",48
+Baseline,"H4a, small uncovered sites",+8.7,+5.2 to +12.4,<0.001,"67,338",48
+Baseline,"H4b, uncovered couriers",−14.6,−18.4 to −10.7,<0.001,"9,649",46
+Sites present in every year,"H1, covered sites",+5.4,−3.2 to +14.8,0.223,"7,921",48
+Sites present in every year,"H2a, Amazon sites against other covered sites",−20.7,−26.0 to −14.9,<0.001,"7,921",48
+Sites present in every year,"H2b, warehousing and electronic shopping against wholesale",−3.4,−9.2 to +2.8,0.276,"7,921",48
+Sites present in every year,"Couriers against wholesale, New York and Minnesota",+46.5,+36.4 to +57.4,<0.001,"7,921",48
+Sites present in every year,"H4a, small uncovered sites",+1.9,−8.2 to +13.2,0.719,"15,812",48
+Sites present in every year,"H4b, uncovered couriers",−15.2,−19.9 to −10.1,<0.001,"3,944",46
+"Laws dated two years early, post-law years dropped","H1, covered sites",+6.2,+0.5 to +12.1,0.031,"22,542",48
+"Laws dated two years early, post-law years dropped","H2a, Amazon sites against other covered sites",−23.5,−41.0 to −0.7,0.044,"22,542",48
+"Laws dated two years early, post-law years dropped","H2b, warehousing and electronic shopping against wholesale",−13.5,−22.6 to −3.3,0.011,"22,542",48
+"Laws dated two years early, post-law years dropped","Couriers against wholesale, New York and Minnesota",−1.4,−9.3 to +7.2,0.745,"22,542",48
+"Laws dated two years early, post-law years dropped","H4a, small uncovered sites",+8.3,+3.0 to +13.8,0.002,"59,132",48
+"Laws dated two years early, post-law years dropped","H4b, uncovered couriers",+19.9,+0.7 to +42.9,0.042,"9,415",46

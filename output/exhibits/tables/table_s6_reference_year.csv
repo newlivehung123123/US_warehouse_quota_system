@@ -1,0 +1,16 @@
+Stack,Group,Sites,Mean employees,Mean hours (thousands),DART rate,TRC rate,Amazon (%),Warehousing and electronic shopping (%),Wholesale (%),Couriers (%)
+California,Covered sites in California,574,352,660,5.83,6.78,5.7,39.7,60.3,0.0
+California,Comparison states,"4,115",356,671,4.09,4.95,5.1,39.2,60.8,0.0
+California,Later-acting states,381,346,657,4.03,4.71,4.2,39.9,60.1,0.0
+New York,Covered sites in New York,282,330,550,5.87,7.00,10.3,14.5,48.6,36.9
+New York,Comparison states,"6,231",381,657,4.14,5.02,9.5,34.1,45.1,20.8
+New York,Later-acting states,534,386,673,4.66,5.73,9.9,34.1,48.1,17.8
+Minnesota,Covered sites in Minnesota,44,587,"1,002",5.48,6.45,20.5,11.4,63.6,25.0
+Minnesota,Comparison states,"2,423",714,"1,211",4.22,5.05,15.4,41.7,38.6,19.7
+Minnesota,Later-acting states,209,736,"1,258",4.81,5.87,12.4,38.8,44.5,16.7
+Washington,Covered sites in Washington,152,290,506,7.29,8.22,7.9,32.2,67.8,0.0
+Washington,Comparison states,"5,642",346,640,3.39,4.04,5.0,43.6,56.4,0.0
+Washington,Later-acting states,519,346,655,3.69,4.27,5.0,41.2,58.8,0.0
+Oregon,Covered sites in Oregon,66,314,566,5.63,6.27,7.6,37.9,62.1,0.0
+Oregon,Comparison states,"4,679",364,661,3.31,3.94,6.7,47.4,52.6,0.0
+Oregon,Later-acting states,421,386,701,3.66,4.21,6.9,45.8,54.2,0.0

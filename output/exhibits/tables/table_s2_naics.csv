@@ -1,0 +1,14 @@
+NAICS,Industry,California,New York,Minnesota,Washington,Oregon
+493110,General warehousing and storage,Covered,Covered,Covered,Covered,Covered
+493120,Refrigerated warehousing and storage,Placebo industry,Covered,Placebo industry,Covered,Placebo industry
+493130,Farm product warehousing and storage,Placebo industry,Placebo industry,Placebo industry,Placebo industry,Placebo industry
+493190,Other warehousing and storage,Placebo industry,Covered,Placebo industry,Covered,Covered
+423,"Merchant wholesalers, durable goods",Covered,Covered,Covered,Covered,Covered
+423450,"Medical, dental and hospital equipment and supplies merchant wholesalers",Covered,Covered,Covered,Covered,Not covered
+424,"Merchant wholesalers, nondurable goods",Covered,Covered,Covered,Covered,Covered
+424210,Drugs and druggists’ sundries merchant wholesalers,Covered,Covered,Covered,Covered,Not covered
+424490,Other grocery and related products merchant wholesalers,Covered,Covered,Covered,Covered,Not covered
+424810,Beer and ale merchant wholesalers,Covered,Covered,Covered,Covered,Not covered
+424820,Wine and distilled alcoholic beverage merchant wholesalers,Covered,Covered,Covered,Covered,Not covered
+454110,Electronic shopping and mail-order houses,Covered,Covered,Covered,Covered,Covered
+492110,Couriers and express delivery services,Courier sample,Covered,Covered,Courier sample,Courier sample

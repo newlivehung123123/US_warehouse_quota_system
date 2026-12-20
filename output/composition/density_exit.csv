@@ -1,0 +1,11 @@
+outcome,stack,estimate_pp,p_ri,ri_draws,placebo_sd_pp,change_80_power_pp,treated_pre_mean_pct,n_site_years,n_treated_site_years
+density_below_threshold,pooled,-1.8227144168286111,0.6296,9999.0,4.02108886320955,11.25904881698674,26.751592356687897,53920.0,2780.0
+density_below_threshold,CA,-2.0311063203859723,,,,,,,
+density_below_threshold,NY,0.8879180438768064,,,,,,,
+density_below_threshold,MN,27.247686284936236,,,,,,,
+density_below_threshold,WA,-7.142231958369122,,,,,,,
+density_below_threshold,OR,0.24728223822917395,,,,,,,
+exit_next_year,pooled,-1.271171489313585,0.557,9999.0,2.500058203773737,7.000162970566464,10.354077253218884,110115.0,5319.0
+exit_next_year,CA,-0.3101845644651144,,,,,,,
+exit_next_year,NY,-3.0313346944575623,,,,,,,
+exit_next_year,MN,-5.449268813058171,,,,,,,

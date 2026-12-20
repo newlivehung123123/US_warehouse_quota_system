@@ -1,0 +1,71 @@
+State group,Year,Sites with 100 or more employees,Sites with a severe injury report,Share of sites (%),Reports matched to a site (%)
+California,2016,261,0,0.00,n.a.
+California,2017,682,0,0.00,0.0
+California,2018,751,0,0.00,n.a.
+California,2019,764,0,0.00,0.0
+California,2020,766,0,0.00,0.0
+California,2021,849,0,0.00,n.a.
+California,2022,968,0,0.00,0.0
+California,2023,"1,056",0,0.00,n.a.
+California,2024,"1,112",0,0.00,n.a.
+California,2025,"1,067",0,0.00,n.a.
+Minnesota,2016,38,0,0.00,0.0
+Minnesota,2017,93,0,0.00,n.a.
+Minnesota,2018,114,0,0.00,n.a.
+Minnesota,2019,119,0,0.00,n.a.
+Minnesota,2020,117,0,0.00,0.0
+Minnesota,2021,127,0,0.00,0.0
+Minnesota,2022,145,0,0.00,n.a.
+Minnesota,2023,158,0,0.00,100.0
+Minnesota,2024,164,0,0.00,n.a.
+Minnesota,2025,153,0,0.00,n.a.
+New York,2016,209,3,1.44,16.7
+New York,2017,207,12,5.80,35.4
+New York,2018,233,8,3.43,38.1
+New York,2019,257,9,3.50,37.2
+New York,2020,259,8,3.09,45.8
+New York,2021,285,5,1.75,32.5
+New York,2022,329,10,3.04,35.7
+New York,2023,375,8,2.13,42.9
+New York,2024,385,5,1.30,22.6
+New York,2025,383,7,1.83,32.1
+Oregon,2016,83,0,0.00,n.a.
+Oregon,2017,81,0,0.00,0.0
+Oregon,2018,92,0,0.00,n.a.
+Oregon,2019,94,0,0.00,n.a.
+Oregon,2020,93,0,0.00,n.a.
+Oregon,2021,98,0,0.00,n.a.
+Oregon,2022,120,0,0.00,n.a.
+Oregon,2023,126,0,0.00,n.a.
+Oregon,2024,124,0,0.00,n.a.
+Oregon,2025,111,0,0.00,n.a.
+Washington,2016,47,0,0.00,n.a.
+Washington,2017,96,0,0.00,0.0
+Washington,2018,116,0,0.00,n.a.
+Washington,2019,145,0,0.00,n.a.
+Washington,2020,155,0,0.00,n.a.
+Washington,2021,172,0,0.00,n.a.
+Washington,2022,191,0,0.00,n.a.
+Washington,2023,209,0,0.00,0.0
+Washington,2024,220,0,0.00,n.a.
+Washington,2025,227,0,0.00,n.a.
+Comparison states,2016,"4,280",118,2.76,31.3
+Comparison states,2017,"4,451",124,2.79,33.9
+Comparison states,2018,"5,012",147,2.93,33.5
+Comparison states,2019,"5,270",158,3.00,34.4
+Comparison states,2020,"5,226",139,2.66,35.4
+Comparison states,2021,"5,925",161,2.72,41.5
+Comparison states,2022,"6,730",194,2.88,41.0
+Comparison states,2023,"7,501",180,2.40,46.4
+Comparison states,2024,"7,648",168,2.20,40.8
+Comparison states,2025,"7,562",150,1.98,38.8
+Later-acting states,2016,424,8,1.89,27.9
+Later-acting states,2017,442,20,4.52,45.2
+Later-acting states,2018,475,14,2.95,30.0
+Later-acting states,2019,491,17,3.46,37.0
+Later-acting states,2020,489,15,3.07,34.4
+Later-acting states,2021,522,18,3.45,45.5
+Later-acting states,2022,568,24,4.23,45.2
+Later-acting states,2023,655,19,2.90,43.6
+Later-acting states,2024,648,22,3.40,47.5
+Later-acting states,2025,663,23,3.47,46.5

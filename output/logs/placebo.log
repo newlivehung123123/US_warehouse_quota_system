@@ -1,0 +1,9 @@
+placebo done H1
+placebo done H2a
+code/ppml_panel.py:177: RuntimeWarning: invalid value encountered in sqrt
+  out.update({'V': V[L:, L:], 'se': np.sqrt(np.diag(V[L:, L:])), 'Hinv': Hinv, 'Sg': Sg, 'L': L, 'H': H,
+placebo done H2b
+placebo done H3b
+placebo done H3b_days
+placebo done H4a
+placebo done H4b

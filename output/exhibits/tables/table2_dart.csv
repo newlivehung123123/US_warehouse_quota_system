@@ -1,0 +1,7 @@
+Estimate,Sites,Treated sites,States,Change (%),95% interval (%),"p, state clusters","p, randomisation","p, Holm",Change found with 80% power (%)
+"H1, covered sites","23,033","1,070",48,+8.5,+4.3 to +12.9,<0.001,0.114,0.572,−13.4
+"H2a, Amazon sites against other covered sites","23,033","1,070",48,−11.9,−14.9 to −8.9,<0.001,0.685,1.000,−29.6
+"H2b, warehousing and electronic shopping against wholesale","23,033","1,070",48,−4.3,−6.8 to −1.7,0.001,0.818,1.000,−23.6
+"Couriers against wholesale, New York and Minnesota","23,033","1,070",48,+26.8,+21.7 to +32.1,<0.001,n.a.,n.a.,n.a.
+"H4a, small uncovered sites","67,338","2,909",48,+8.7,+5.2 to +12.4,<0.001,0.066,0.426,+13.6
+"H4b, uncovered couriers","9,649",515,46,−14.6,−18.4 to −10.7,<0.001,0.061,0.426,+26.8

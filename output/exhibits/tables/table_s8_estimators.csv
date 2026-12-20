@@ -1,0 +1,19 @@
+Estimate,Estimator,Change (%),95% interval (%),Change in DART cases per 100 full-time workers,Interval from
+"H1, covered sites","Stacked Poisson, against every pre-law year (baseline)",+8.5,+4.3 to +12.9,n.a.,State clusters
+"H1, covered sites","Stacked Poisson, against the reference year",+3.2,+0.4 to +6.0,n.a.,State clusters
+"H1, covered sites",Sun and Abraham (2021),+4.1,+2.0 to +6.3,n.a.,State clusters
+"H1, covered sites","Borusyak et al. (2024), Poisson imputation",+5.3,+2.1 to +11.3,n.a.,"Bootstrap of states within each stack, 499 draws"
+"H1, covered sites","Callaway and Sant’Anna (2021), DART rate",−4.3,−9.0 to −1.7,−0.22,"Bootstrap of states within each stack, 499 draws"
+"H1, covered sites","Callaway and Sant’Anna (2021), DART rate weighted by hours",−2.2,−10.2 to +2.5,−0.12,"Bootstrap of states within each stack, 499 draws"
+"H4a, small uncovered sites","Stacked Poisson, against every pre-law year (baseline)",+8.7,+5.2 to +12.4,n.a.,State clusters
+"H4a, small uncovered sites","Stacked Poisson, against the reference year",+5.9,+2.8 to +9.0,n.a.,State clusters
+"H4a, small uncovered sites",Sun and Abraham (2021),+7.8,+5.7 to +10.0,n.a.,State clusters
+"H4a, small uncovered sites","Borusyak et al. (2024), Poisson imputation",+9.2,+2.7 to +12.6,n.a.,"Bootstrap of states within each stack, 499 draws"
+"H4a, small uncovered sites","Callaway and Sant’Anna (2021), DART rate",+7.1,−0.2 to +13.6,+0.20,"Bootstrap of states within each stack, 499 draws"
+"H4a, small uncovered sites","Callaway and Sant’Anna (2021), DART rate weighted by hours",+3.9,−1.5 to +6.6,+0.12,"Bootstrap of states within each stack, 499 draws"
+"H4b, uncovered couriers","Stacked Poisson, against every pre-law year (baseline)",−14.6,−18.4 to −10.7,n.a.,State clusters
+"H4b, uncovered couriers","Stacked Poisson, against the reference year",−25.3,−31.1 to −19.1,n.a.,State clusters
+"H4b, uncovered couriers",Sun and Abraham (2021),−26.8,−30.1 to −23.3,n.a.,State clusters
+"H4b, uncovered couriers","Borusyak et al. (2024), Poisson imputation",−14.5,−18.9 to −10.1,n.a.,"Bootstrap of states within each stack, 499 draws"
+"H4b, uncovered couriers","Callaway and Sant’Anna (2021), DART rate",−19.6,−21.7 to −6.0,−2.22,"Bootstrap of states within each stack, 499 draws"
+"H4b, uncovered couriers","Callaway and Sant’Anna (2021), DART rate weighted by hours",−30.5,−32.9 to −5.9,−3.54,"Bootstrap of states within each stack, 499 draws"

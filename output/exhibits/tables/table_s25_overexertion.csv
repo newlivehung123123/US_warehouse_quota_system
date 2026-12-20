@@ -1,0 +1,19 @@
+State group,Year,Sites,Cases,Overexertion in the text (%),Overexertion by OSHA code (%),Musculoskeletal disorder by OSHA code (%)
+California,2023,701,"20,516",51.4,55.2,46.7
+California,2024,730,"18,049",50.6,56.7,56.4
+California,2025,726,"18,949",49.0,n.a.,n.a.
+Minnesota,2023,102,"2,080",42.2,46.8,37.8
+Minnesota,2024,102,"1,782",46.7,54.0,53.3
+Minnesota,2025,95,"2,110",44.3,n.a.,n.a.
+New York,2023,261,"5,814",40.2,46.8,29.2
+New York,2024,269,"5,537",41.6,49.3,49.0
+New York,2025,278,"5,852",40.4,n.a.,n.a.
+Oregon,2023,80,"2,373",52.5,57.1,48.2
+Oregon,2024,80,"1,940",48.6,57.2,56.9
+Oregon,2025,83,"2,218",51.2,n.a.,n.a.
+Washington,2023,120,"3,767",56.0,62.0,48.0
+Washington,2024,138,"4,262",56.8,65.7,65.4
+Washington,2025,146,"4,139",53.4,n.a.,n.a.
+Other states,2023,"5,242","108,378",44.7,47.6,39.2
+Other states,2024,"5,365","97,091",44.6,49.3,49.0
+Other states,2025,"5,465","105,648",41.3,n.a.,n.a.

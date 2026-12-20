@@ -1,0 +1,9 @@
+Estimate,Draws,Standard deviation of placebo estimates,Fall found with 80% power (%),Rise found with 80% power (%),Estimate (%)
+"H1, covered sites","9,999",0.0515,−13.4,+15.5,+8.5
+"H2a, Amazon sites against other covered sites","9,998",0.1252,−29.6,+42.0,−11.9
+"H2b, warehousing and electronic shopping against wholesale","9,999",0.0959,−23.6,+30.8,−4.3
+"H3a, excess mass","9,999",0.7160,n.a.,+2.005 excess mass,+0.340 excess mass
+"H3b, DJTR and other cases against DAFW cases","9,999",0.2358,−48.3,+93.5,+2.7
+Days away per DAFW case,"9,999",0.0939,−23.1,+30.1,−7.2
+"H4a, small uncovered sites","9,999",0.0456,−12.0,+13.6,+8.7
+"H4b, uncovered couriers","9,999",0.0849,−21.2,+26.8,−14.6

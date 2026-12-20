@@ -1,0 +1,13 @@
+Sample or model,Estimate,Change (%),95% interval (%),"p, state clusters",Sites,States
+Baseline,"H1, covered sites",+8.5,+4.3 to +12.9,<0.001,"23,033",48
+Baseline,"H2a, Amazon sites against other covered sites",−11.9,−14.9 to −8.9,<0.001,"23,033",48
+Baseline,"H2b, warehousing and electronic shopping against wholesale",−4.3,−6.8 to −1.7,0.001,"23,033",48
+Baseline,"Couriers against wholesale, New York and Minnesota",+26.8,+21.7 to +32.1,<0.001,"23,033",48
+Baseline,"H4a, small uncovered sites",+8.7,+5.2 to +12.4,<0.001,"67,338",48
+Baseline,"H4b, uncovered couriers",−14.6,−18.4 to −10.7,<0.001,"9,649",46
+Comparison states with the same enforcement regime,"H1, covered sites",+8.8,+5.4 to +12.4,<0.001,"10,432",48
+Comparison states with the same enforcement regime,"H2a, Amazon sites against other covered sites",−11.9,−14.4 to −9.3,<0.001,"10,432",48
+Comparison states with the same enforcement regime,"H2b, warehousing and electronic shopping against wholesale",−4.3,−7.1 to −1.5,0.003,"10,432",48
+Comparison states with the same enforcement regime,"Couriers against wholesale, New York and Minnesota",+26.3,+21.0 to +31.8,<0.001,"10,432",48
+Comparison states with the same enforcement regime,"H4a, small uncovered sites",+8.2,+4.1 to +12.5,<0.001,"29,262",48
+Comparison states with the same enforcement regime,"H4b, uncovered couriers",−8.7,−13.7 to −3.5,0.001,"3,742",20

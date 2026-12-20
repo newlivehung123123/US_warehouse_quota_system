@@ -1,0 +1,41 @@
+p_year,p_company,p_est,p_addr,p_zip,p_naics,p_emp,file_year,company_name,establishment_name,street_address,zip5,naics6,annual_average_employees,verdict
+2021.0,"Denver Cold Storage, Inc.","Denver Cold Storage, Inc.",555A Sandy Hill Road,17517,493120,73.0,2022,"Denver Cold Storage, Inc.","Denver Cold Storage, Inc. Warehouse 1",555a Sandy Hill Road,17517,493110,53.0,same site
+2019.0,,1964-00020111,8275 U.S. ROUTE 130,08110,424490,297.0,2021,,1964-00020111,8275 U.S. ROUTE 130,08110,424490,170.0,same site
+2020.0,"WIT Logistics, LLC",IDC,2301 Reeves Rd.,46168,493110,31.0,2023,"CEVA Contract Logistics US, Inc.",CEVA Logistics 1680201F												,														2301 Reeves Road Ste.100																																																			,46168,493110,495.0,"same building, new employer (logistics contract changed)"
+2019.0,"Wal-Mart Stores East, LP",9511,32200 N AVIS DR,48071,454110,103.0,2020,"Wal-Mart Stores East, LP",9511,32200 N AVIS DR,48071,454110,73.0,same site
+2019.0,"Wal-Mart Stores East, LP",7855,114 FISCHER PARKWAY,46933,484121,131.0,2020,"Wal-Mart Stores East, LP",7855,114 FISCHER PARKWAY,46933,493110,167.0,same site
+2019.0,Menard,ECDC SORTATION AS - 3009,4860 MENARD DRIVE,54703,493110,96.0,2020,Menard,ECDC SORTATION AS - 3009,4860 MENARD DRIVE,49311,493110,103.0,same site
+2021.0,Raymour & Flanigan Furniture,SS-Liverpool CSC,7272 Morgan Road,13090,493110,78.0,2022,Raymour & Flanigan Furniture,SS-LIVERPOOL SERVICE CENTER,7272 Morgan Road,13088,493110,134.0,same site
+2018.0,"FedEx Ground Package System, Inc.",551,7 LONG LAKE ROAD,55115,492110,129.0,2019,"FedEx Ground Package System, Inc.",ZSPL/551,7 LONG LAKE ROAD,55115,492110,143.0,same site
+2024.0,Aldi Florida LLC,1747  Rpb1000,1171 NORTH STATE ROAD 7,33411,493110,545.0,2025,,RPB - ALDI FLORIDA LLC,1171 NORTH STATE ROAD 7,33411,493110,523.0,same site
+2021.0,FreshPoint,FreshPoint Denver,5151 Bannock Street,80216,424480,135.0,2022,FreshPoint,FreshPoint Denver,5151 Bannock Street,80216,424480,166.0,same site
+2023.0,Sysco Corporation,Sysco Northeast Redistribution Center,1000 Baugh Dr,22630,493120,265.0,2024,Sysco North RDC,Sysco North RDC,1000 Baugh Drive,22630,493120,162.0,same site
+2019.0,GEODIS Logistics,GEODIS LOGISTICS 24,790 Taylor Road,60440,493110,174.0,2020,GEODIS Logistics,GEODIS LOGISTICS US 22,790 Taylor Rd.,60446,493110,155.0,probably same site
+2024.0,S P RICHARDS COMPANY,S P RICHARDS COMPANY,1815 Beggrow St.,43137,424120,43.0,2025,SP RICHARDS,SP RICHARDS,1815 Beggrow St. Columbus Ohio,43137,424120,90.0,same site
+2019.0,"Amazon.com Services, Inc.",AMZL : DSF6,6015 Giant Road,94806,493110,3882.0,2020,Amazon.com Services LLC,AMZL : DSF6,6015 Giant Road,94806,493110,751.0,same site
+2021.0,Stanley Black & Decker,Stanley Black & Decker,8601 E Sam Lee Lane,76262,493110,445.0,2023,Stanley Black and Decker,"Northlake DC (T&O, TOOLS)",8601 E. Sam Lee Lane,76262,493110,280.0,same site
+2021.0,,ECDC BLDG 21 - 3039,4787 COUNTY LINE RD,54703,493110,107.0,2022,Menard,ECDC BLDG 21 - 3039,4787 COUNTY LINE RD,54703,493110,105.0,same site
+2018.0,"FedEx Ground Package System, Inc.",182,1000 WILLOWBROOK ROAD,18067,492110,361.0,2019,"FedEx Ground Package System, Inc.",LEHI/182,1000 WILLOWBROOK RD,18067,492110,933.0,same site
+2018.0,COSTCO WHOLESALE,0288 - DALLAS TX (DRY) DEPOT,3730 MOUNTAIN CREEK PARKWAY,75236,493110,90.0,2019,Costco Wholesale,0288 - DALLAS TX (DRY) DEPOT,3730 MOUNTAIN CREEK PARKWAY,75236,493110,95.0,same site
+2018.0,Kroger,425-DC425,5079 BLEDSOE ROAD,38141,493110,544.0,2019,Kroger-Memphis Logistics,425-DC425,5079 BLEDSOE ROAD,38141,493110,533.0,same site
+2019.0,B Braun Group,B. Braun Medical Inc.,"1151 Mildred Ave., Ste. B",91761,493110,62.0,2020,"B. Braun Medical, Inc.","Ontario, CA-DC",1151 Mildred Street Suite B,91761,493110,57.0,same site
+2022.0,Walmart Inc.,7016,10695 FREEDOM TRL,22942,493120,1367.0,2023,Walmart Inc.,WM 7016,10695 FREEDOM TRL,22942,493120,1147.0,same site
+2020.0,,MI-WYOMI05-Chem Bev Service - Wyoming MI,5385 CLAY AVE,49548,424420,30.0,2025,"Gordon Food Service, Inc. MI-WYOMI05",MI-WYOMI05,5385 Clay Ave SW,49548,424410,60.0,same site
+2017.0,Wal-Mart Stores Inc.,6090,5400 W HIGHWAY 83,84307,493120,719.0,2018,Wal-Mart Stores Inc.,6090,5400 W HIGHWAY 83,84307,493120,719.0,same site
+2018.0,HealthTrust Supply Chain,HealthTrust Supply Chain - Delta Market,129 New Camelia Blvd,70433,493110,53.0,2019,HealthTrust Supply Chain,HealthTrust Supply Chain - Delta Market,129 New Camelia Blvd,70433,493110,54.0,same site
+2018.0,,4769-561-POTTERY BARN,"3675 GALLERIA SPACE #3675, 3680",55435,423210,71.0,2019,,4769-561-POTTERY BARN,"3675 GALLERIA SPACE #3675, 3680",55435,423210,80.0,same site
+2018.0,Wal-Mart Stores Inc.,6047,181 WALMART RD,15522,493120,767.0,2019,"Wal-Mart Stores East, LP",6047,181 WALMART ROAD,15522,493120,715.0,same site
+2018.0,"Dot Foods, Inc.","Dot Foods, Inc.- Arizona",2565 Landon Drive,86442,493110,71.0,2019,"Dot Foods, Inc.","Dot Foods, Inc.- AZ",2565 Landon Dr.,86442,493110,111.0,same site
+2016.0,"CAPSTONE LOGISTICS, LLC",30515 - CAPSTONE AMERICOLD HATFIELD PA,2525 BERGEY ROAD,19440,493110,89.0,2017,CAPSTONE LOGISTICS LLC,30515 - CAPSTONE AMERICOLD HATFIELD,2525 BERGEY ROAD,19440,493110,108.0,same site
+2017.0,Staples,"Stoneham, MA SDO",200 Fallon Road,02180,492110,86.0,2018,Staples Inc.,SDO - Stoneham,200 Fallon Rd.,02128,492110,77.0,same site
+2019.0,"DEAN TRANSPORTATION, INC.",FDD SOCAL South - COI South - DTI,17851 E RAILROAD STREET,91748,424430,104.0,2020,DFA DAIRY BRANDS TRANSPORTATION LLC,DFA TRANSPORTATION - CITY OF INDUSTRY CA-SOUTH,17851 E RAILROAD STREET,91748,424430,70.0,same site
+2018.0,Penske Corporation,"Penske : 4308-00 Delphi Packard DCM/El Paso, TX",48 Walter Jones Blvd.,79906,493110,175.0,2022,Penke Logistics LLC.,"DCM : 4308-00 Aptiv-DCM/El Paso, TX",48 Walter Jones Blvd.,79906,493110,149.0,same site
+2023.0,US Foods,6I US Foods Kansas City/Topeka,4725 NW US Hwy 24,66618,424410,421.0,2024,US Foods,US Foods Kansas City,4725 NW US Highway 24,66618,424410,422.0,same site
+2017.0,FEDEX EXPRESS,462410001,2459 AVIATION DRIVE,46241,492110,281.0,2018,FEDEX EXPRESS,462410001,"2459 AVIATION DRIVE, HANGAR MAINTENANCE",46241,492110,251.0,same site
+2022.0,"TLD Logistics Services, Inc.",TLD Fontana,14613 Bar Harbor Road,92336,493110,52.0,2023,"TLD Logistics Services, Inc.",TLD Fontana,14613 Bar Harbor Rd,92336,493110,149.0,same site
+2020.0,Amazon.com Services LLC,North America Fulfillment Centers (FCs) : BNA2,500 Duke Drive,37090,493110,1359.0,2021,Amazon.com Services LLC,Amazon.com Services LLC - BNA2,500 Duke Drive,37090,493110,1104.0,same site
+2016.0,"Ferguson Enterprises, Inc.",Front Royal - 620 Fairground Rd,620 Fairground Rd,22630,423720,237.0,2017,"Ferguson Enterprises, Inc.","Front Royal,VA",620 Fairground Road,22630,423720,356.0,same site
+2022.0,"Tomra of North America, Inc","Tomra of North America, Inc","1 Corporate Drive, Suite 710",06484,423930,157.0,2024,TOMRA of North America,TOMRA Shelton Office,"1 Corporate Drive, STE 710",06484,423930,62.0,probably same site
+2022.0,Walmart Inc.,6047,181 WALMART ROAD,15522,493120,1026.0,2023,Walmart Inc.,WM 6047,181 WALMART ROAD,15522,493120,943.0,same site
+2016.0,Wal-Mart Stores Inc.,7014,239 GODDARD RD,04240,493120,628.0,2018,Wal-Mart Stores Inc.,7014,239 GODDARD RD,04240,493120,615.0,same site
+2019.0,Edges Electrical Group,San Jose,1135 Auzerais,95126,423610,105.0,2021,Edges Electrical Group,San Jose,1135 Auzerais Avenue,95126,423610,154.0,same site

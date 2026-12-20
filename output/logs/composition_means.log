@@ -1,0 +1,2 @@
+density_below_threshold -1.82 pp, RI p 0.6296 {'CA': np.float64(-2.03), 'NY': np.float64(0.89), 'MN': np.float64(27.25), 'WA': np.float64(-7.14), 'OR': np.float64(0.25)}
+exit_next_year -1.27 pp, RI p 0.557 {'CA': np.float64(-0.31), 'NY': np.float64(-3.03), 'MN': np.float64(-5.45)}

@@ -1,0 +1,199 @@
+H1 baseline 6s
+H1 matched_regime 7s
+H1 later_acting 7s
+H1 drop_2020_2021 8s
+H1 drop_partial 9s
+H1 window_2016_2025 13s
+H1 balanced 14s
+H1 placebo_law_2yr 15s
+H1 statewide 20s
+H1 amazon_year_fe 27s
+H1 drop_CA 28s
+H1 drop_NY 29s
+H1 drop_MN 30s
+H1 drop_WA 31s
+H1 drop_OR 32s
+H2a baseline 37s
+H2a matched_regime 37s
+H2a later_acting 37s
+H2a drop_2020_2021 38s
+H2a drop_partial 40s
+H2a window_2016_2025 41s
+H2a balanced 42s
+H2a placebo_law_2yr 43s
+H2a statewide 45s
+H2a amazon_year_fe 52s
+H2a drop_CA 53s
+H2a drop_NY 54s
+H2a drop_MN 56s
+H2a drop_WA 57s
+H2a drop_OR 58s
+H2b baseline 63s
+H2b matched_regime 64s
+H2b later_acting 64s
+H2b drop_2020_2021 65s
+H2b drop_partial 66s
+H2b window_2016_2025 68s
+H2b balanced 69s
+H2b placebo_law_2yr 70s
+H2b statewide 72s
+H2b amazon_year_fe 80s
+H2b drop_CA 81s
+H2b drop_NY 82s
+H2b drop_MN 84s
+H2b drop_WA 85s
+H2b drop_OR 86s
+H4a baseline 102s
+H4a matched_regime 107s
+H4a later_acting 108s
+H4a drop_2020_2021 112s
+H4a drop_partial 116s
+H4a window_2016_2025 129s
+H4a balanced 132s
+H4a placebo_law_2yr 135s
+H4a drop_CA 139s
+H4a drop_NY 143s
+H4a drop_MN 146s
+H4a drop_WA 150s
+H4a drop_OR 154s
+H4b baseline 165s
+H4b matched_regime 165s
+H4b later_acting 165s
+H4b drop_2020_2021 166s
+H4b drop_partial 166s
+H4b window_2016_2025 168s
+H4b balanced 169s
+H4b placebo_law_2yr 169s
+H4b drop_CA 170s
+H4b drop_OR 170s
+H4b drop_WA 170s
+placebo_naics_all_sizes 171s
+placebo_naics_100plus 171s
+placebo_493120_493190_CA_MN 172s
+      hypothesis                       check                     term     pct    se  p_cluster  n_units  n_treated_units
+              H1                    baseline               treat_post   8.503 0.020      0.000    23033           1070.0
+              H1              matched_regime               treat_post   8.805 0.016      0.000    10432           1070.0
+              H1                later_acting               treat_post  -3.030 0.067      0.648     3002           1070.0
+              H1              drop_2020_2021               treat_post   7.489 0.024      0.003    22721           1039.0
+              H1                drop_partial               treat_post   8.330 0.020      0.000    22943           1070.0
+              H1            window_2016_2025               treat_post   9.249 0.023      0.000    23108           1074.0
+              H1                    balanced               treat_post   5.430 0.043      0.223     7921            332.0
+              H1             placebo_law_2yr               treat_post   6.179 0.028      0.031    22542           1051.0
+              H1                   statewide               treat_post   8.617 0.020      0.000    30303           1610.0
+              H1              amazon_year_fe               treat_post   8.877 0.017      0.000    23033           1070.0
+              H1                     drop_CA               treat_post  11.486 0.032      0.001    18569            516.0
+              H1                     drop_NY               treat_post   6.734 0.015      0.000    16778            799.0
+              H1                     drop_MN               treat_post   8.213 0.020      0.000    20636           1026.0
+              H1                     drop_WA               treat_post   9.102 0.022      0.000    17559            926.0
+              H1                     drop_OR               treat_post   8.490 0.021      0.000    18590           1013.0
+              H1               dart_rate_ols               treat_post   2.132 0.052      0.033    23128              NaN
+             H2a                    baseline               treat_post  13.671 0.022      0.000    23033           1070.0
+             H2a                    baseline      treat_post_x_amazon -11.925 0.017      0.000    23033           1070.0
+             H2a              matched_regime               treat_post  13.957 0.017      0.000    10432           1070.0
+             H2a              matched_regime      treat_post_x_amazon -11.896 0.015      0.000    10432           1070.0
+             H2a                later_acting               treat_post   0.869 0.068      0.899     3002           1070.0
+             H2a                later_acting      treat_post_x_amazon -10.359 0.008      0.000     3002           1070.0
+             H2a              drop_2020_2021               treat_post  19.334 0.018      0.000    22721           1039.0
+             H2a              drop_2020_2021      treat_post_x_amazon -27.116 0.056      0.000    22721           1039.0
+             H2a                drop_partial               treat_post  13.605 0.021      0.000    22943           1070.0
+             H2a                drop_partial      treat_post_x_amazon -12.387 0.020      0.000    22943           1070.0
+             H2a            window_2016_2025               treat_post  14.995 0.025      0.000    23108           1074.0
+             H2a            window_2016_2025      treat_post_x_amazon -13.358 0.020      0.000    23108           1074.0
+             H2a                    balanced               treat_post  14.359 0.037      0.000     7921            332.0
+             H2a                    balanced      treat_post_x_amazon -20.661 0.036      0.000     7921            332.0
+             H2a             placebo_law_2yr               treat_post  15.308 0.029      0.000    22542           1051.0
+             H2a             placebo_law_2yr      treat_post_x_amazon -23.471 0.133      0.044    22542           1051.0
+             H2a                   statewide               treat_post  13.655 0.022      0.000    30303           1610.0
+             H2a                   statewide      treat_post_x_amazon -12.176 0.018      0.000    30303           1610.0
+             H2a              amazon_year_fe               treat_post   9.301 0.016      0.000    23033           1070.0
+             H2a              amazon_year_fe      treat_post_x_amazon  -1.037 0.048      0.830    23033           1070.0
+             H2a                     drop_CA               treat_post  17.420 0.025      0.000    18569            516.0
+             H2a                     drop_CA      treat_post_x_amazon -14.765 0.017      0.000    18569            516.0
+             H2a                     drop_NY               treat_post  11.720 0.015      0.000    16778            799.0
+             H2a                     drop_NY      treat_post_x_amazon -10.640 0.008      0.000    16778            799.0
+             H2a                     drop_MN               treat_post  13.466 0.022      0.000    20636           1026.0
+             H2a                     drop_MN      treat_post_x_amazon -11.987 0.018      0.000    20636           1026.0
+             H2a                     drop_WA               treat_post  14.120 0.023      0.000    17559            926.0
+             H2a                     drop_WA      treat_post_x_amazon -12.200 0.020      0.000    17559            926.0
+             H2a                     drop_OR               treat_post  13.376 0.021      0.000    18590           1013.0
+             H2a                     drop_OR      treat_post_x_amazon -11.490 0.015      0.000    18590           1013.0
+             H2a               dart_rate_ols               treat_post   4.683 0.042      0.000    23128              NaN
+             H2a               dart_rate_ols      treat_post_x_amazon -33.578 0.380      0.000    23128              NaN
+             H2b                    baseline               treat_post   8.858 0.018      0.000    23033           1070.0
+             H2b                    baseline treat_post_x_warehousing  -4.291 0.013      0.001    23033           1070.0
+             H2b              matched_regime               treat_post   9.188 0.017      0.000    10432           1070.0
+             H2b              matched_regime treat_post_x_warehousing  -4.299 0.015      0.003    10432           1070.0
+             H2b                later_acting               treat_post  -3.199 0.073      0.654     3002           1070.0
+             H2b                later_acting treat_post_x_warehousing  -3.283 0.021      0.119     3002           1070.0
+             H2b              drop_2020_2021               treat_post  11.759 0.036      0.002    22721           1039.0
+             H2b              drop_2020_2021 treat_post_x_warehousing -11.664 0.041      0.002    22721           1039.0
+             H2b                drop_partial               treat_post   8.656 0.019      0.000    22943           1070.0
+             H2b                drop_partial treat_post_x_warehousing  -4.352 0.013      0.001    22943           1070.0
+             H2b            window_2016_2025               treat_post   9.226 0.016      0.000    23108           1074.0
+             H2b            window_2016_2025 treat_post_x_warehousing  -4.166 0.012      0.001    23108           1074.0
+             H2b                    balanced               treat_post   2.427 0.031      0.437     7921            332.0
+             H2b                    balanced treat_post_x_warehousing  -3.393 0.032      0.276     7921            332.0
+             H2b             placebo_law_2yr               treat_post  14.358 0.023      0.000    22542           1051.0
+             H2b             placebo_law_2yr treat_post_x_warehousing -13.471 0.057      0.011    22542           1051.0
+             H2b                   statewide               treat_post   9.111 0.018      0.000    30303           1610.0
+             H2b                   statewide treat_post_x_warehousing  -4.716 0.012      0.000    30303           1610.0
+             H2b              amazon_year_fe               treat_post   4.908 0.029      0.099    23033           1070.0
+             H2b              amazon_year_fe treat_post_x_warehousing   3.195 0.043      0.461    23033           1070.0
+             H2b                     drop_CA               treat_post   5.759 0.022      0.009    18569            516.0
+             H2b                     drop_CA treat_post_x_warehousing  -2.121 0.023      0.361    18569            516.0
+             H2b                     drop_NY               treat_post   9.802 0.016      0.000    16778            799.0
+             H2b                     drop_NY treat_post_x_warehousing  -5.132 0.010      0.000    16778            799.0
+             H2b                     drop_MN               treat_post   9.307 0.017      0.000    20636           1026.0
+             H2b                     drop_MN treat_post_x_warehousing  -4.894 0.011      0.000    20636           1026.0
+             H2b                     drop_WA               treat_post   9.017 0.019      0.000    17559            926.0
+             H2b                     drop_WA treat_post_x_warehousing  -4.131 0.015      0.006    17559            926.0
+             H2b                     drop_OR               treat_post   8.489 0.019      0.000    18590           1013.0
+             H2b                     drop_OR treat_post_x_warehousing  -3.962 0.014      0.005    18590           1013.0
+             H2b               dart_rate_ols               treat_post   2.960 0.079      0.054    23128              NaN
+             H2b               dart_rate_ols treat_post_x_warehousing  -5.272 0.119      0.022    23128              NaN
+             H4a                    baseline               treat_post   8.727 0.017      0.000    67338           2909.0
+             H4a              matched_regime               treat_post   8.240 0.020      0.000    29262           2909.0
+             H4a                later_acting               treat_post   6.395 0.019      0.001     8471           2909.0
+             H4a              drop_2020_2021               treat_post  10.908 0.034      0.002    63354           2698.0
+             H4a                drop_partial               treat_post   8.635 0.019      0.000    65595           2854.0
+             H4a            window_2016_2025               treat_post   9.418 0.016      0.000    68967           2972.0
+             H4a                    balanced               treat_post   1.943 0.054      0.719    15812            638.0
+             H4a             placebo_law_2yr               treat_post   8.272 0.025      0.002    59132           2542.0
+             H4a                     drop_CA               treat_post   6.478 0.019      0.001    55562           1775.0
+             H4a                     drop_NY               treat_post   8.566 0.019      0.000    53666           2347.0
+             H4a                     drop_MN               treat_post   9.844 0.014      0.000    51849           2439.0
+             H4a                     drop_WA               treat_post   9.012 0.017      0.000    53328           2462.0
+             H4a                     drop_OR               treat_post   8.776 0.017      0.000    54947           2613.0
+             H4a               dart_rate_ols               treat_post   7.724 0.084      0.007    99292              NaN
+             H4b                    baseline               treat_post -14.617 0.023      0.000     9649            515.0
+             H4b              matched_regime               treat_post  -8.736 0.028      0.001     3742            515.0
+             H4b                later_acting               treat_post -27.283 0.033      0.000     1180            515.0
+             H4b              drop_2020_2021               treat_post  -3.556 0.038      0.337     9514            493.0
+             H4b                drop_partial               treat_post -14.635 0.023      0.000     9614            515.0
+             H4b            window_2016_2025               treat_post -10.929 0.024      0.000     9670            516.0
+             H4b                    balanced               treat_post -15.166 0.030      0.000     3944            204.0
+             H4b             placebo_law_2yr               treat_post  19.936 0.089      0.042     9415            502.0
+             H4b                     drop_CA               treat_post -14.874 0.030      0.000     7234            203.0
+             H4b                     drop_OR               treat_post -14.831 0.024      0.000     6027            442.0
+             H4b                     drop_WA               treat_post -14.322 0.025      0.000     6037            385.0
+             H4b               dart_rate_ols               treat_post  -9.865 0.157      0.000     9876              NaN
+placebo_industry     placebo_naics_all_sizes               treat_post  -4.602 0.045      0.293     2306            130.0
+placebo_industry       placebo_naics_100plus               treat_post  -6.289 0.067      0.330      727             24.0
+placebo_industry placebo_493120_493190_CA_MN               treat_post  -2.104 0.053      0.690     1445            101.0
+           check hypothesis         wald  df  p_cluster
+        baseline         H1 8.001440e+01   6        0.0
+  matched_regime         H1 9.772610e+01   6        0.0
+    later_acting         H1 8.903945e+02   6        0.0
+window_2016_2025         H1 1.559639e+02   8        0.0
+        balanced         H1 2.804250e+02   6        0.0
+       statewide         H1 7.336840e+01   6        0.0
+        baseline        H4a 1.381699e+02   6        0.0
+  matched_regime        H4a 1.632072e+02   6        0.0
+    later_acting        H4a 3.029504e+02   6        0.0
+window_2016_2025        H4a 9.471040e+01   8        0.0
+        balanced        H4a 4.144398e+02   6        0.0
+        baseline        H4b 2.078929e+02   6        0.0
+  matched_regime        H4b 9.885440e+01   6        0.0
+    later_acting        H4b 1.736225e+14   6        0.0
+window_2016_2025        H4b 6.179217e+02   8        0.0
+        balanced        H4b 3.954322e+02   6        0.0

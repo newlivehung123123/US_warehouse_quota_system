@@ -1,0 +1,19 @@
+Sample,Hypothesis,Wald statistic,Leads,"p, state clusters"
+Baseline,H1,80.0,6,<0.001
+Matched enforcement regime,H1,97.7,6,<0.001
+Later-acting states,H1,not computed,6,not computed
+Panel from 2016 to 2025,H1,156.0,8,<0.001
+Sites present in every year,H1,280.4,6,<0.001
+Statewide employee rule,H1,73.4,6,<0.001
+Baseline,H4a,138.2,6,<0.001
+Matched enforcement regime,H4a,163.2,6,<0.001
+Later-acting states,H4a,not computed,6,not computed
+Panel from 2016 to 2025,H4a,94.7,8,<0.001
+Sites present in every year,H4a,414.4,6,<0.001
+Baseline,H4b,207.9,6,<0.001
+Matched enforcement regime,H4b,98.9,6,<0.001
+Later-acting states,H4b,not computed,6,not computed
+Panel from 2016 to 2025,H4b,617.9,8,<0.001
+Sites present in every year,H4b,395.4,6,<0.001
+"Baseline, state cluster covariance",H1,80.0,6,<0.001
+"Baseline, randomisation covariance",H1,2.9,6,0.704

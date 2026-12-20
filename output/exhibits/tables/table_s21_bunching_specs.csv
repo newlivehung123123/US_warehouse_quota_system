@@ -1,0 +1,10 @@
+Specification,"California and Minnesota, before","California and Minnesota, after","Change, California","Change, Minnesota","Change, comparison states",Change against comparison states,"Change against New York, Oregon and Washington",Change against uncovered sites in California and Minnesota
+"Baseline, interval 0.90 to 1.00, degree 7, national benchmark",−0.064,+0.204,+0.323,−0.787,−0.073,+0.340,+0.790,−0.156
+Interval 0.85 to 1.00,+0.013,+0.105,+0.117,−0.406,+0.018,+0.074,+0.287,−0.030
+Interval 0.95 to 1.00,+0.114,+0.068,+0.047,−1.638,−0.025,−0.020,+0.368,−0.828
+Interval 0.90 to 1.10 excluded,−0.046,+0.218,+0.323,−0.854,−0.065,+0.329,+0.745,−0.050
+Polynomial of degree 5,−0.099,+0.179,+0.332,−0.804,−0.105,+0.384,+0.782,−0.095
+Polynomial of degree 9,−0.146,+0.094,+0.294,−0.734,−0.113,+0.353,+0.751,−0.199
+DART rate in place of the TRC rate,+0.157,+0.192,−0.056,+1.622,+0.015,+0.019,−0.153,−0.802
+Benchmark of the same year,−0.111,+0.210,+0.294,+1.343,−0.048,+0.369,+0.715,+0.075
+State benchmark,+0.018,0.000,−0.026,−0.328,+0.145,−0.163,−0.544,+0.138

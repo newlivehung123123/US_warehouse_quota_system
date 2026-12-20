@@ -1,0 +1,7 @@
+hypothesis,term,score_t,p_wild_score,B,n_clusters
+H1,treat_post,1.6401673933466059,0.0702,9999,48
+H2a,treat_post_x_amazon,-1.6270476918651675,0.0164,9999,48
+H2b,treat_post_x_warehousing,-1.1219396221185283,0.2576,9999,48
+H3b_days,treat_post,-1.1904350171174227,0.1796,9999,45
+H4a,treat_post,1.5380640737412374,0.0507,9999,48
+H4b,treat_post,-1.2895131601288905,0.1107,9999,46

@@ -1,0 +1,25 @@
+H1 point estimates 6s
+H1 bootstrap 20s
+H4a point estimates 34s
+H4a bootstrap 90s
+H4b point estimates 92s
+H4b bootstrap 97s
+hypothesis                                  estimator     pct  pct_lo  pct_hi                               se_type  boot_se  att_rate_points
+        H1                 stacked_ppml_all_pre_years   8.503   4.271  12.906                         state cluster      NaN              NaN
+        H1                stacked_ppml_reference_year   3.170   0.399   6.016                         state cluster      NaN              NaN
+        H1                           sun_abraham_2021   4.120   2.001   6.282                         state cluster      NaN              NaN
+        H1       borusyak_jaravel_spiess_2024_poisson   5.338   2.130  11.349 stratified state bootstrap, 499 draws    2.258              NaN
+        H1                callaway_santanna_2021_rate  -4.286  -9.030  -1.703 stratified state bootstrap, 499 draws    1.769           -0.217
+        H1 callaway_santanna_2021_rate_hours_weighted  -2.183 -10.160   2.503 stratified state bootstrap, 499 draws    2.794           -0.121
+       H4a                 stacked_ppml_all_pre_years   8.727   5.183  12.391                         state cluster      NaN              NaN
+       H4a                stacked_ppml_reference_year   5.867   2.813   9.011                         state cluster      NaN              NaN
+       H4a                           sun_abraham_2021   7.789   5.658   9.962                         state cluster      NaN              NaN
+       H4a       borusyak_jaravel_spiess_2024_poisson   9.222   2.671  12.575 stratified state bootstrap, 499 draws    2.703              NaN
+       H4a                callaway_santanna_2021_rate   7.147  -0.176  13.599 stratified state bootstrap, 499 draws    3.532            0.203
+       H4a callaway_santanna_2021_rate_hours_weighted   3.923  -1.516   6.568 stratified state bootstrap, 499 draws    2.158            0.119
+       H4b                 stacked_ppml_all_pre_years -14.617 -18.401 -10.657                         state cluster      NaN              NaN
+       H4b                stacked_ppml_reference_year -25.324 -31.078 -19.090                         state cluster      NaN              NaN
+       H4b                           sun_abraham_2021 -26.794 -30.130 -23.298                         state cluster      NaN              NaN
+       H4b       borusyak_jaravel_spiess_2024_poisson -14.495 -18.935 -10.095 stratified state bootstrap, 499 draws    2.214              NaN
+       H4b                callaway_santanna_2021_rate -19.591 -21.704  -5.955 stratified state bootstrap, 499 draws    3.963           -2.218
+       H4b callaway_santanna_2021_rate_hours_weighted -30.464 -32.880  -5.866 stratified state bootstrap, 499 draws    8.834           -3.536

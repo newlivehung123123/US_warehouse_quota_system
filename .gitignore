@@ -1,0 +1,22 @@
+# Only the replication package is public. Raw OSHA files and the derived data/ folder are
+# too large for GitHub and are rebuilt by code/01 to code/12. Drafts and notes stay local.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/code/
+!/output/
+!/data_raw/
+
+/code/__pycache__/
+/code/21_build_manuscript.py
+/code/22_build_supplement.py
+/code/docx_common.py
+
+/data_raw/*
+!/data_raw/download_log.tsv
+!/data_raw/bls_soii/
+!/data_raw/osha_enforcement/
+
+.DS_Store

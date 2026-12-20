@@ -1,0 +1,6 @@
+Estimate,Change (%),95% interval (%),"p, state clusters","Groups of state, industry and size",Site-years,States
+"H1, covered sites",+6.7,+3.7 to +9.9,<0.001,"12,433","183,065",48
+"H2a, Amazon sites against other covered sites",−12.9,−17.2 to −8.3,<0.001,"12,433","183,065",48
+"H2b, warehousing and electronic shopping against wholesale",−1.4,−12.3 to +10.9,0.816,"12,433","183,065",48
+"Couriers against wholesale, New York and Minnesota",+23.9,+12.0 to +37.1,<0.001,"12,433","183,065",48
+"H4b, uncovered couriers",−19.2,−23.0 to −15.1,<0.001,"1,065","73,479",46

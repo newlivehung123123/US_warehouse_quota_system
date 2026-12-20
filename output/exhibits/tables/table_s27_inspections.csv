@@ -1,0 +1,81 @@
+State group,Year,Inspections,Programmed,Warehouse emphasis programme,Sites with 100 or more employees,Inspections per 100 sites,Emphasis inspections per 100 sites
+California,2016,463,57,0,261,177.4,0.00
+California,2017,432,43,0,682,63.3,0.00
+California,2018,518,96,0,751,69.0,0.00
+California,2019,491,125,0,764,64.3,0.00
+California,2020,418,76,0,766,54.6,0.00
+California,2021,356,58,0,849,41.9,0.00
+California,2022,474,103,0,973,48.7,0.00
+California,2023,466,120,2,"1,066",43.7,0.19
+California,2024,407,98,9,"1,120",36.3,0.80
+California,2025,446,89,6,"1,093",40.8,0.55
+Minnesota,2016,43,25,0,38,113.2,0.00
+Minnesota,2017,50,22,0,93,53.8,0.00
+Minnesota,2018,108,85,0,114,94.7,0.00
+Minnesota,2019,83,64,0,119,69.7,0.00
+Minnesota,2020,49,27,0,117,41.9,0.00
+Minnesota,2021,50,32,0,127,39.4,0.00
+Minnesota,2022,68,44,0,145,46.9,0.00
+Minnesota,2023,79,49,0,159,49.7,0.00
+Minnesota,2024,52,34,16,164,31.7,9.76
+Minnesota,2025,109,83,17,155,70.3,10.97
+New York,2016,124,33,0,209,59.3,0.00
+New York,2017,141,51,0,207,68.1,0.00
+New York,2018,165,68,0,233,70.8,0.00
+New York,2019,156,60,0,257,60.7,0.00
+New York,2020,42,15,0,259,16.2,0.00
+New York,2021,98,26,0,285,34.4,0.00
+New York,2022,107,15,0,334,32.0,0.00
+New York,2023,128,53,29,376,34.0,7.71
+New York,2024,120,40,46,391,30.7,11.76
+New York,2025,106,27,25,395,26.8,6.33
+Oregon,2016,188,105,0,83,226.5,0.00
+Oregon,2017,185,89,0,81,228.4,0.00
+Oregon,2018,186,86,0,92,202.2,0.00
+Oregon,2019,179,88,0,94,190.4,0.00
+Oregon,2020,51,18,0,93,54.8,0.00
+Oregon,2021,68,10,0,98,69.4,0.00
+Oregon,2022,122,41,0,122,100.0,0.00
+Oregon,2023,204,91,0,131,155.7,0.00
+Oregon,2024,177,76,12,127,139.4,9.45
+Oregon,2025,223,96,27,118,189.0,22.88
+Washington,2016,231,74,0,47,491.5,0.00
+Washington,2017,214,57,0,96,222.9,0.00
+Washington,2018,199,37,0,116,171.6,0.00
+Washington,2019,170,30,0,145,117.2,0.00
+Washington,2020,207,35,0,155,133.5,0.00
+Washington,2021,223,27,0,172,129.7,0.00
+Washington,2022,299,49,0,193,154.9,0.00
+Washington,2023,310,57,0,215,144.2,0.00
+Washington,2024,351,83,0,225,156.0,0.00
+Washington,2025,297,53,0,234,126.9,0.00
+"Comparison states, State Plan",2016,873,277,0,"1,328",65.7,0.00
+"Comparison states, State Plan",2017,999,350,0,"1,447",69.0,0.00
+"Comparison states, State Plan",2018,861,287,0,"1,663",51.8,0.00
+"Comparison states, State Plan",2019,888,252,0,"1,743",50.9,0.00
+"Comparison states, State Plan",2020,608,141,0,"1,737",35.0,0.00
+"Comparison states, State Plan",2021,847,198,0,"1,992",42.5,0.00
+"Comparison states, State Plan",2022,910,189,0,"2,265",40.2,0.00
+"Comparison states, State Plan",2023,894,228,53,"2,508",35.6,2.11
+"Comparison states, State Plan",2024,983,260,175,"2,620",37.5,6.68
+"Comparison states, State Plan",2025,928,253,149,"2,606",35.6,5.72
+"Comparison states, federal OSHA",2016,"1,350",280,0,"2,939",45.9,0.00
+"Comparison states, federal OSHA",2017,"1,404",286,0,"2,991",46.9,0.00
+"Comparison states, federal OSHA",2018,"1,385",298,0,"3,329",41.6,0.00
+"Comparison states, federal OSHA",2019,"1,487",366,0,"3,510",42.4,0.00
+"Comparison states, federal OSHA",2020,846,144,0,"3,478",24.3,0.00
+"Comparison states, federal OSHA",2021,"1,146",184,0,"3,922",29.2,0.00
+"Comparison states, federal OSHA",2022,"1,458",251,0,"4,473",32.6,0.00
+"Comparison states, federal OSHA",2023,"1,887",630,281,"5,023",37.6,5.59
+"Comparison states, federal OSHA",2024,"1,847",623,499,"5,053",36.6,9.88
+"Comparison states, federal OSHA",2025,"1,390",433,393,"5,087",27.3,7.73
+Later-acting states,2016,239,25,0,424,56.4,0.00
+Later-acting states,2017,198,14,0,442,44.8,0.00
+Later-acting states,2018,212,10,0,475,44.6,0.00
+Later-acting states,2019,257,26,0,491,52.3,0.00
+Later-acting states,2020,114,14,0,489,23.3,0.00
+Later-acting states,2021,191,17,0,522,36.6,0.00
+Later-acting states,2022,222,16,0,572,38.8,0.00
+Later-acting states,2023,251,42,18,660,38.0,2.73
+Later-acting states,2024,286,96,88,653,43.8,13.48
+Later-acting states,2025,184,41,28,684,26.9,4.09

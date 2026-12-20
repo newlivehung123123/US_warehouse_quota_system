@@ -1,0 +1,5 @@
+stage,candidate_edges,links_added,conflicts,sites,refused_by_industry_guard,refused_by_name_or_industry_rule
+identifier,241498,241498,0,267479,,
+EIN and ZIP,170259,58450,731,209029,,
+address and ZIP,256324,41789,1772,167240,12284.0,
+fuzzy name and address,149060,21078,49434,146162,,444557.0

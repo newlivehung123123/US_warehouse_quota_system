@@ -1,0 +1,6 @@
+State,Law,In force,First full year,Reference year,Employees at one site,Employees in the state,NAICS codes covered,Couriers covered,Injury trigger,Covered sites,Amazon sites,DART rate
+California,Assembly Bill 701 (2021),1 January 2022,2022,2021,100,"1,000","493110, 423, 424, 454110",No,1.5 times the warehousing average,574,33,5.83
+New York,Warehouse Worker Protection Act (2022),19 June 2023,2024,2022,100,"1,000","493 except 493130, 423, 424, 454110",Yes,No trigger,282,29,5.87
+Minnesota,Minnesota Statutes 182.6526,1 August 2023,2024,2022,250,"1,000","493110, 423, 424, 454110",Yes,1.3 times the industry average,44,9,5.48
+Washington,Revised Code of Washington 49.84,1 July 2024,2025,2023,100,"1,000","493 except 493130, 423, 424, 454110",No,No trigger,152,12,7.29
+Oregon,House Bill 4127 (2024),1 January 2025,2025,2024,100,"1,000","493 except 493120 and 493130, 423 and 424 except five codes, 454110",No,No trigger,66,5,5.63

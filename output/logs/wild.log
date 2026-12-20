@@ -1,0 +1,6 @@
+{'hypothesis': 'H1', 'term': 'treat_post', 'score_t': np.float64(1.6401673933466059), 'p_wild_score': np.float64(0.0702), 'B': 9999, 'n_clusters': 48}
+{'hypothesis': 'H2a', 'term': 'treat_post_x_amazon', 'score_t': np.float64(-1.6270476918651675), 'p_wild_score': np.float64(0.0164), 'B': 9999, 'n_clusters': 48}
+{'hypothesis': 'H2b', 'term': 'treat_post_x_warehousing', 'score_t': np.float64(-1.1219396221185283), 'p_wild_score': np.float64(0.2576), 'B': 9999, 'n_clusters': 48}
+{'hypothesis': 'H3b_days', 'term': 'treat_post', 'score_t': np.float64(-1.1904350171174227), 'p_wild_score': np.float64(0.1796), 'B': 9999, 'n_clusters': 45}
+{'hypothesis': 'H4a', 'term': 'treat_post', 'score_t': np.float64(1.5380640737412374), 'p_wild_score': np.float64(0.0507), 'B': 9999, 'n_clusters': 48}
+{'hypothesis': 'H4b', 'term': 'treat_post', 'score_t': np.float64(-1.2895131601288905), 'p_wild_score': np.float64(0.1107), 'B': 9999, 'n_clusters': 46}
